@@ -25558,5 +25558,41 @@
     "part": 77,
     "name": "Ván Rồng 7 sao (Đệ 2)",
     "description": "Vật phẩm sự kiện"
+  },
+  {
+    "isUpToUp": false,
+    "id": 2130,
+    "type": 5,
+    "gender": 3,
+    "level": 1,
+    "strRequire": 0,
+    "iconID": 17889,
+    "part": -1,
+    "name": "Cải trang Moro",
+    "description": "Vật phẩm sự kiện"
+  },
+  {
+    "isUpToUp": false,
+    "id": 2131,
+    "type": 11,
+    "gender": 3,
+    "level": 1,
+    "strRequire": 0,
+    "iconID": 18002,
+    "part": 521,
+    "name": "Đeo lưng bàn phím MT",
+    "description": "Vật phẩm sự kiện"
+  },
+  {
+    "isUpToUp": false,
+    "id": 2132,
+    "type": 27,
+    "gender": 3,
+    "level": 1,
+    "strRequire": 0,
+    "iconID": 14520,
+    "part": -1,
+    "name": "Hộp trắng bí ẩn",
+    "description": "Vật phẩm đua top"
   }
 ]
